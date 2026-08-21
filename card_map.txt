@@ -7,3 +7,4 @@ visa.png: visa
 untitled.png: untitled
 cashapp.png: cashapp
 larq.png: larq
+claude.png: claude
