@@ -6,3 +6,4 @@ mastercard.png: mastercard
 visa.png: visa
 untitled.png: untitled
 cashapp.png: cashapp
+larq.png: larq
