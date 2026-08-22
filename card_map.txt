@@ -8,3 +8,4 @@ untitled.png: untitled
 cashapp.png: cashapp
 larq.png: larq
 claude.png: claude
+figma.png: figma
