@@ -67,7 +67,7 @@ chesskid.jpg: ^(.*\.)?chesskid\.com
 chickfila.jpg: ^(.*\.)?chick-fil-a\.com
 chipotle.png: ^(.*\.)?chipotle\.com
 citymapper.png: ^(.*\.)?citymapper\.com
-claude.png: ^(.*\.)?claude\.[ai|com]
+claude.png: ^(.*\.)?claude\.(ai|com)
 cloudflare.jpg: ^(.*\.)?cloudflare\.com
 coachme.png: ^(.*\.)?coach\.me
 codepen.png: ^(.*\.)?codepen\.com
