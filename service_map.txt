@@ -54,6 +54,7 @@ caf.png: ^(.*\.)?caf\.fr
 calm.png: ^(.*\.)?calm\.com
 cardiogram.png: ^(.*\.)?cardiogr\.am
 careerbuilder.png: ^(.*\.)?careerbuilder\.com
+cashapp.png: ^(.*\.)?cash\.app
 cbs.png: ^(.*\.)?cbs\.com
 chainscc.png: ^(.*\.)?chains\.cc
 changedotorg.png: ^(.*\.)?change\.org
@@ -66,6 +67,7 @@ chesskid.jpg: ^(.*\.)?chesskid\.com
 chickfila.jpg: ^(.*\.)?chick-fil-a\.com
 chipotle.png: ^(.*\.)?chipotle\.com
 citymapper.png: ^(.*\.)?citymapper\.com
+claude.png: ^(.*\.)?claude\.[ai|com]
 cloudflare.jpg: ^(.*\.)?cloudflare\.com
 coachme.png: ^(.*\.)?coach\.me
 codepen.png: ^(.*\.)?codepen\.com
@@ -119,6 +121,7 @@ facebook.png: ^(.*\.)?facebook\.com
 fancy.png: ^(.*\.)?fancy\.com
 fedex.png: ^(.*\.)?fedex\.com
 feedly.jpg: ^(.*\.)?feedly\.com
+figma.png: ^(.*\.)?figma\.com
 firefox.png: ^(.*\.)?firefox\.com
 fitbit.png: ^(.*\.)?fitbit\.com
 fitlist.png: ^(.*\.)?fitmobi\.com
@@ -179,6 +182,7 @@ jetbrains.png: ^(.*\.)?jetbrains\.com
 kayak.png: ^(.*\.)?kayak\.com
 kickstarter.png: ^(.*\.)?kickstarter\.com
 kvartplata.png: ^(.*\.)?kvartplata\.info
+larq.png: ^(.*\.)?livelarq\.com
 lastfm.png: ^(.*\.)?last\.fm
 lastpass.png: ^(.*\.)?lastpass\.com
 lcl.png: ^(.*\.)?lcl\.fr
@@ -308,6 +312,7 @@ uber.jpg: ^(.*\.)?uber\.com
 uberconference.jpg: ^(.*\.)?uberconference\.com
 udacity.png: ^(.*\.)?udacity\.com
 underarmour.png: ^(.*\.)?underarmour\.com
+untitled.png: ^(.*\.)?untitled\.stream
 ups.png: ^(.*\.)?ups\.com
 urbansitter.png: ^(.*\.)?urbansitter\.com
 ustream.png: ^(.*\.)?ustream\.tv
