@@ -3,4 +3,6 @@ diners.png: diners
 discover.png: discover
 jcb.jpg: jcb
 mastercard.png: mastercard
+rupay.png: rupay
+unionpay.png: unionpay
 visa.png: visa

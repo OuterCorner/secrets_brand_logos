@@ -52,6 +52,7 @@ bugcrowd.png: ^(.*\.)?bugcrowd\.com
 buzzfeed.png: ^(.*\.)?buzzfeed\.com
 caf.png: ^(.*\.)?caf\.fr
 calm.png: ^(.*\.)?calm\.com
+canva.png: ^(.*\.)?canva\.com
 cardiogram.png: ^(.*\.)?cardiogr\.am
 careerbuilder.png: ^(.*\.)?careerbuilder\.com
 cashapp.png: ^(.*\.)?cash\.app
@@ -73,6 +74,7 @@ coachme.png: ^(.*\.)?coach\.me
 codepen.png: ^(.*\.)?codepen\.com
 codeschool.jpg: ^(.*\.)?codeschool\.com
 cody.png: ^(.*\.)?codyapp\.com
+coinbase.png: ^(.*\.)?coinbase\.com
 convertkit.png: ^(.*\.)?convertkit\.com
 coopcouk.png: ^(.*\.)?coop\.co\.uk
 copy.png: ^(.*\.)?copy\.com
@@ -88,9 +90,10 @@ deviantart.png: ^(.*\.)?deviantart\.com
 dhgate.png: ^(.*\.)?dhgate\.com
 directv.png: ^(.*\.)?directv\.com
 directvnow.png: ^(.*\.)?directvnow\.com
-discord.jpg: ^(.*\.)?discordapp\.com
+discord.jpg: ^(.*\.)?(discordapp|discord)\.com
 discover.png: ^(.*\.)?discover\.com
 disneymovies.png: ^(.*\.)?disneymoviesanywhere\.com
+disneyplus.png: ^(.*\.)?disneyplus\.com
 disqus.jpg: ^(.*\.)?disqus\.com
 doctolib.png: ^(.*\.)?doctolib\.fr
 docusign.jpg: ^(.*\.)?docusign\.net
@@ -200,7 +203,7 @@ maaf.png: ^(.*\.)?maaf\.fr
 macrumors.png: ^(.*\.)?macrumors\.com
 mailchimp.jpg: ^(.*\.)?mailchimp\.com
 mapbox.png: ^(.*\.)?mapbox\.com
-mastadon.png: ^(.*\.)?mastadon\.social
+mastadon.png: ^(.*\.)?mastodon\.social
 mbta.png: ^(.*\.)?mbta\.com
 mediatemple.jpg: ^(.*\.)?mediatemple\.net
 medisafe.png: ^(.*\.)?medisafe\.com
@@ -209,7 +212,7 @@ meh.jpg: ^(.*\.)?meh\.com
 metacritic.png: ^(.*\.)?metacritic\.com
 meundies.png: ^(.*\.)?meundies\.com
 microblog.png: ^(.*\.)?micro\.blog
-microsoft.png: login\.live\.com
+microsoft.png: ^(login\.live\.com|login\.microsoftonline\.com)
 mimo.png: ^(.*\.)?getmimo\.com
 minecraft.png: ^(.*\.)?minecraft\.net
 mint.png: ^(.*\.)?mint\.com
@@ -218,6 +221,7 @@ mondocteur.png: ^(.*\.)?mondocteur\.fr
 moo.jpg: ^(.*\.)?moo\.com
 mta.png: ^(.*\.)?mta\.info
 musixmatch.png: ^(.*\.)?musixmatch\.com
+n26.png: ^(.*\.)?n26\.com
 namecheap.png: ^(.*\.)?namecheap\.com
 netflix.jpg: ^(.*\.)?netflix\.com
 newegg.jpg: ^(.*\.)?newegg\.com
@@ -226,10 +230,12 @@ newtonmail.png: ^(.*\.)?newtonhq\.com
 nextdoor.png: ^(.*\.)?nextdoor\.com
 nike.png: ^(.*\.)?nike\.com
 nintendo.png: ^(.*\.)?nintendo\.com
+notion.png: ^(.*\.)?notion\.(so|com)
 npm.png: ^(.*\.)?npmjs\.com
 nytimes.png: ^(.*\.)?nytimes\.com
 oauth.png: ^(.*\.)?oauth\.io
 okcupid.png: ^(.*\.)?okcupid\.com
+openai.png: ^(.*\.)?(openai|chatgpt)\.com
 opentable.png: ^(.*\.)?opentable\.com
 outercorner.png: ^(.*\.)?outercorner\.com
 overcast.jpg: ^(.*\.)?overcast\.fm
@@ -252,7 +258,7 @@ pornhub.png: ^(.*\.)?pornhub\.com
 postmates.png: ^(.*\.)?postmates\.com
 postofficecouk.png: ^(.*\.)?postoffice\.co\.uk
 probely.jpg: ^(.*\.)?probely\.com
-protonmail.png: ^(.*\.)?protonmail\.[com|ch]
+protonmail.png: ^(.*\.)?(protonmail\.(com|ch)|proton\.me)
 qq.png: ^(.*\.)?qq\.com
 queerty.png: ^(.*\.)?queerty\.com
 raptr.png: ^(.*\.)?raptr\.com
@@ -260,6 +266,8 @@ recon.png: ^(.*\.)?recon\.com
 reddit.png: ^(.*\.)?reddit\.com
 redrobin.jpg: ^(.*\.)?redrobin\.com
 restaurantdotcom.png: ^(.*\.)?restaurant\.com
+revolut.png: ^(.*\.)?revolut\.com
+roblox.png: ^(.*\.)?roblox\.com
 runkeeper.png: ^(.*\.)?runkeeper\.com
 screenconnect.jpg: ^(.*\.)?screenconnect\.com
 scribd.png: ^(.*\.)?scribd\.com
@@ -293,14 +301,16 @@ stumbleupon.png: ^(.*\.)?stumbleupon\.com
 survs.png: ^(.*\.)?survs\.com
 tailscale.png: ^(.*\.)?tailscale\.com
 teambeachbody.png: ^(.*\.)?teambeachbody\.com
+telegram.png: ^(.*\.)?telegram\.org
 tflgovuk.png: ^(.*\.)?tfl\.gov\.uk
 theguardian.png: ^(.*\.)?theguardian\.com
 thenounproject.png: ^(.*\.)?thenounproject\.com
 ticketmaster.png: ^(.*\.)?ticketmaster\.com
+tiktok.png: ^(.*\.)?tiktok\.com
 tinder.png: ^(.*\.)?tinder\.com
 tivo.png: ^(.*\.)?tivo\.com
 tradiio.png: ^(.*\.)?tradiio\.com
-transferwise.png: ^(.*\.)?transferwise\.com
+transferwise.png: ^(.*\.)?(transferwise|wise)\.com
 trello.jpg: ^(.*\.)?trello\.com
 tripadvisor.png: ^(.*\.)?tripadvisor\.\*
 trueachievements.png: ^(.*\.)?trueachievements\.com
@@ -335,6 +345,7 @@ webmd.png: ^(.*\.)?webmd\.com
 webportage.png: ^(.*\.)?webportage\.com
 weev.png: ^(.*\.)?weev\.store
 weibo.png: ^(.*\.)?weibo\.com
+whatsapp.png: ^(.*\.)?whatsapp\.com
 wikipedia.png: ^(.*\.)?wikipedia\.org
 wish.jpg: ^(.*\.)?wish\.com
 wolfram.png: ^(.*\.)?wolframalpha\.com
@@ -347,10 +358,12 @@ xat.png: ^(.*\.)?xat\.com
 xtube.png: ^(.*\.)?xtube\.com
 yahoo.png: ^(.*\.)?yahoo\.com
 yelp.png: ^(.*\.)?yelp\.com
+youtube.png: ^(.*\.)?youtube\.com
 yummly.png: ^(.*\.)?yummly\.co
 zalando.png: ^(.*\.)?zalando\.[de|at|ch|uk|pl|be|nl|es|it|fr|lu|no|se|dk|fi|com]
 zenefits.png: ^(.*\.)?zenefits\.com
 zipcar.png: ^(.*\.)?zipcar\.com
 zocdoc.png: ^(.*\.)?zocdoc\.com
 zombiesrun.png: ^(.*\.)?zombiesrungame\.com
+zoom.png: ^(.*\.)?zoom\.(us|com)
 zwift.jpg: ^(.*\.)?zwift\.com
