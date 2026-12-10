@@ -288,9 +288,10 @@ starbucks.jpg: ^(.*\.)?starbucks\.com
 steam.png: ^(.*\.)?steampowered\.com
 stopandshop.png: ^(.*\.)?stopandshop\.com
 strava.png: ^(.*\.)?strava\.com
-stripe.jpg: ^(.*\.)?stripe\.com
+stripe.png: ^(.*\.)?stripe\.com
 stumbleupon.png: ^(.*\.)?stumbleupon\.com
 survs.png: ^(.*\.)?survs\.com
+tailscale.png: ^(.*\.)?tailscale\.com
 teambeachbody.png: ^(.*\.)?teambeachbody\.com
 tflgovuk.png: ^(.*\.)?tfl\.gov\.uk
 theguardian.png: ^(.*\.)?theguardian\.com
@@ -341,6 +342,7 @@ wordpress.png: ^(.*\.)?wordpress\.[com|org]
 workflow.png: ^(.*\.)?workflow\.is
 wsl.png: ^(.*\.)?worldsurfleague\.com
 wunderlist.png: ^(.*\.)?wunderlist\.com
+x.png: ^(.*\.)?x\.com
 xat.png: ^(.*\.)?xat\.com
 xtube.png: ^(.*\.)?xtube\.com
 yahoo.png: ^(.*\.)?yahoo\.com
